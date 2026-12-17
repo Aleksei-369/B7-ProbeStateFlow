@@ -1,4 +1,5 @@
 # Временные папки сборки и кэш Simulink
+resources/project
 slprj/
 *_ert_rtw/
 *_grt_rtw/
